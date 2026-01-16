@@ -1,4 +1,4 @@
-Nuts and Bolts
+1.Nuts and Bolts
 5.5 g × 2 = 11 g = 0.011 kg Embodied energy = 10.92 MJ
 
 0.8 g × 8 = 6.4 g = 0.0064 kg Embodied energy = 0.128 MJ
